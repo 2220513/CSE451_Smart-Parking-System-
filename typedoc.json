@@ -1,0 +1,14 @@
+{
+  "entryPoints": [
+    "src/AppContext.tsx",
+    "src/constants.ts",
+    "src/types.ts",
+    "src/lib/utils.ts"
+  ],
+  "out": "docs",
+  "name": "SmartPark Source Code Documentation",
+  "includeVersion": true,
+  "excludePrivate": true,
+  "excludeExternals": true,
+  "skipErrorChecking": true
+}
